@@ -1,12 +1,46 @@
-# React + Vite
+# Wassim Nasr — Cybersecurity Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal engineering portfolio showcasing security operations (SOC/SIEM), network defense, security automation (SOAR), application security testing, and full-stack software development.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19 + TypeScript + Vite 7
+- React Router v7
+- Tailwind CSS v3 with Midnight Navy × Electric Blue CSS custom properties
+- Framer Motion (`reducedMotion="user"`)
+- Lucide React icons
+- Interactive React + SVG architecture diagrams and Engineering Map
+- React Hook Form + Zod validation + Express `/api/contact` with honeypot & rate limiting
 
-## Expanding the ESLint configuration
+## Local Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Runs the Express + Vite server on `http://0.0.0.0:3000`.
+
+## Production Build
+
+```bash
+npm run build
+npm start
+```
+
+## Optional Contact Form Relay
+
+Copy `.env.example` to `.env` and populate server-side EmailJS variables (`EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID`, `EMAILJS_PUBLIC_KEY`, `EMAILJS_PRIVATE_KEY`) to enable outbound email delivery without exposing secrets in the browser.
+
+## Routes
+
+- `/` — Editorial homepage (Hero, Engineering Identity, Selected Projects, Interactive Engineering Map, Skills, Experience & Education, Final CTA)
+- `/projects` — Filterable case-study index
+- `/projects/soar-analyst-console`
+- `/projects/soc-monitoring-lab`
+- `/projects/secure-network-infrastructure`
+- `/projects/web-application-security`
+- `/projects/full-stack-development`
+- `/about` — Background, target PFE roles, education, verification policy
+- `/resume` — Structured printable CV + real PDF/Markdown downloads
+- `/contact` — Validated, spam-protected, rate-limited contact form

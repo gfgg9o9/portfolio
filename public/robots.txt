@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-two-sable-s5cj6ne2zn.vercel.app/sitemap.xml

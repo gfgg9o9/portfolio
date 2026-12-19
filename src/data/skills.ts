@@ -1,0 +1,151 @@
+import type { SkillGroup, EngineeringDomain } from '../types/portfolio';
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    id: 'network-infrastructure',
+    name: 'Network Security & Infrastructure',
+    summary: 'Multi-site segmentation, FortiGate policies, encrypted site-to-site VPNs, routing, domain services, and virtualization.',
+    skills: [
+      'Network Security and Segmentation',
+      'FortiGate Firewall Configuration',
+      'Firewall Policies and Traffic Filtering',
+      'IPsec Site-to-Site VPN',
+      'Routing, TCP/IP and Network Troubleshooting',
+      'Active Directory, DNS and Group Policy',
+      'Windows Server and Linux',
+      'VMware and KVM/libvirt',
+    ],
+  },
+  {
+    id: 'soc-siem-monitoring',
+    name: 'SOC, SIEM & Security Monitoring',
+    summary: 'Centralized log collection, endpoint telemetry, structured alert triage, and controlled adversary simulation.',
+    skills: [
+      'Wazuh',
+      'Sysmon',
+      'Centralized Syslog Collection',
+      'Security Event Analysis',
+      'Security Alert Investigation',
+      'Incident Analysis and IOC Investigation',
+      'Atomic Red Team',
+    ],
+  },
+  {
+    id: 'security-automation',
+    name: 'Security Automation',
+    summary: 'Python-driven analyst workflows, threat-intel lookups, and repeatable SOAR orchestration.',
+    skills: [
+      'Python Scripting',
+      'VirusTotal API and IOC Enrichment',
+      'Shuffle SOAR Workflows',
+      'Security Workflow Automation',
+    ],
+  },
+  {
+    id: 'programming-software',
+    name: 'Programming & Software Development',
+    summary: 'Full-stack web platforms, REST APIs, state management, and cross-platform mobile applications.',
+    skills: [
+      'Python',
+      'JavaScript',
+      'Java',
+      'SQL',
+      'React',
+      'Redux',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+      'MERN Stack',
+      'Flutter',
+      'REST API Development',
+    ],
+  },
+  {
+    id: 'databases-tools',
+    name: 'Databases & Tools',
+    summary: 'Relational, document, and embedded audit persistence alongside containerization and security testing tools.',
+    skills: [
+      'MongoDB',
+      'MySQL',
+      'SQLite',
+      'Docker',
+      'Git',
+      'Kali Linux',
+    ],
+  },
+];
+
+export const ENGINEERING_DOMAINS: EngineeringDomain[] = [
+  {
+    id: 'security-operations',
+    label: 'Security Operations',
+    shortLabel: 'SOC & SIEM',
+    description:
+      'Centralized monitoring, endpoint telemetry collection, alert triage queues, and structured investigation workflows built around Wazuh and Sysmon.',
+    technologies: ['Wazuh', 'Sysmon', 'Alert analysis', 'IOC enrichment', 'Incident workflows', 'Atomic Red Team'],
+    projectSlugs: ['soar-analyst-console', 'soc-monitoring-lab'],
+    angleDeg: -90,
+    cx: 400,
+    cy: 78,
+  },
+  {
+    id: 'network-security',
+    label: 'Network Security',
+    shortLabel: 'Network Defense',
+    description:
+      'Segmented multi-site virtual topologies using FortiGate firewalls, IPsec VPN tunnels, and centralized syslog forwarding into SIEM monitoring.',
+    technologies: ['FortiGate', 'IPsec VPN', 'Syslog', 'Wazuh', 'Linux'],
+    projectSlugs: ['secure-network-infrastructure', 'soc-monitoring-lab'],
+    angleDeg: -30,
+    cx: 660,
+    cy: 175,
+  },
+  {
+    id: 'security-automation',
+    label: 'Security Automation',
+    shortLabel: 'Automation',
+    description:
+      'Python-based analyst tooling, read-only SSH ingestion, SQLite audit trails, Shuffle playbooks, and analyst-triggered VirusTotal IOC enrichment.',
+    technologies: ['Python', 'SQLite', 'Shuffle', 'VirusTotal API', 'Read-only SSH'],
+    projectSlugs: ['soar-analyst-console', 'secure-network-infrastructure'],
+    angleDeg: 30,
+    cx: 660,
+    cy: 365,
+  },
+  {
+    id: 'application-security',
+    label: 'Application Security',
+    shortLabel: 'AppSec',
+    description:
+      'Structured web application penetration testing methodology, controlled vulnerability validation, risk evaluation, and practical remediation guidance.',
+    technologies: ['Kali Linux', 'OWASP Juice Shop', 'Reconnaissance', 'Risk Assessment'],
+    projectSlugs: ['web-application-security', 'full-stack-development'],
+    angleDeg: 90,
+    cx: 400,
+    cy: 462,
+  },
+  {
+    id: 'software-engineering',
+    label: 'Software Engineering',
+    shortLabel: 'Software Eng.',
+    description:
+      'Full-stack web platforms, REST APIs, relational and document databases, admin dashboards, and cross-platform Flutter mobile applications.',
+    technologies: ['JavaScript', 'Python', 'Java', 'React', 'Redux', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB', 'MySQL', 'Flutter'],
+    projectSlugs: ['full-stack-development', 'soar-analyst-console'],
+    angleDeg: 150,
+    cx: 140,
+    cy: 365,
+  },
+  {
+    id: 'cloud-infrastructure',
+    label: 'Cloud & Infrastructure',
+    shortLabel: 'Infrastructure',
+    description:
+      'Active Directory domain environments, DNS, Group Policy, Linux servers, container workflows, and hypervisor labs running on VMware and KVM.',
+    technologies: ['Windows Server', 'Active Directory', 'Linux', 'VMware', 'KVM', 'AWS', 'Docker'],
+    projectSlugs: ['soc-monitoring-lab', 'secure-network-infrastructure'],
+    angleDeg: -150,
+    cx: 140,
+    cy: 175,
+  },
+];

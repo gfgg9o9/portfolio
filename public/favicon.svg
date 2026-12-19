@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="4" fill="#0F172A" />
-  <text x="16" y="22" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#38BDF8" text-anchor="middle">W</text>
-  <rect x="1" y="1" width="30" height="30" rx="3" stroke="#38BDF8" stroke-width="1" fill="none" stroke-opacity="0.3" />
+  <rect width="32" height="32" rx="6" fill="#07111F" />
+  <rect x="1" y="1" width="30" height="30" rx="5" stroke="#398BFA" stroke-width="1" stroke-opacity="0.35" fill="none" />
+  <text x="16" y="21.5" font-family="Manrope, Inter, sans-serif" font-size="13" font-weight="800" fill="#EAF2FA" text-anchor="middle" letter-spacing="-0.5">WN<tspan fill="#398BFA">.</tspan></text>
 </svg>
